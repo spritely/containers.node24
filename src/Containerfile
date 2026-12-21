@@ -94,7 +94,8 @@ RUN apt-get update && apt-get install -y \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
-RUN corepack enable && corepack enable pnpm && corepack prepare pnpm@${PNPM_VERSION} --activate
+# Node 26 images no longer ship corepack, so install pnpm with npm instead
+RUN npm install -g pnpm@${PNPM_VERSION}
 
 ENV PULUMI_SKIP_UPDATE_CHECK=true
 
