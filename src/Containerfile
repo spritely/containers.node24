@@ -18,7 +18,7 @@ FROM docker.io/node:26.14.0-trixie@sha256:7cac8c49096be811e6fd4b965ace0998580f86
 ARG AZURE_CLI_VERSION=2.94.1
 # Pulumi releases: https://www.pulumi.com/docs/install/versions/
 # renovate: datasource=github-releases depName=pulumi/pulumi extractVersion=^v(?<version>.*)$
-ARG PULUMI_VERSION=3.279.0
+ARG PULUMI_VERSION=3.280.0
 # Obtain the version number from: https://dl.k8s.io/release/stable.txt
 # Version will be something like v1.32.2 but commands below require using the major and minor version only
 # kubectl releases: https://kubernetes.io/releases/
